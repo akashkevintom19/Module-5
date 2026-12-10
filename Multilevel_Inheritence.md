@@ -74,4 +74,7 @@ Enter location: Chennai
 Name: Akash
 Age: 18
 Location: Chennai
+```
+
+## ✅ Result
 Thus, the program to get and display a person's name, age, and location using multilevel inheritance was written and executed successfully, and the output was verified.
